@@ -12,7 +12,7 @@
   + Users can upload videos to their channel
   + Users can see and play videos
 
-### 4. Likes (04/10/2018, 2 days)
+### 4. Likes
   + Logged in users can 'like' or 'dislike' videos
   + The like ratio is displayed for each video
 
@@ -24,7 +24,7 @@
   + Users can search for other videos and channels 
   + Video/Channels can be searched via title
 
-### 7. Production README (04/13/2018, 0.5 days)
+### 7. Production README
 
 # Extra Additions
 ### Subscriptions
