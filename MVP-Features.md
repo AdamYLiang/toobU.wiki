@@ -1,0 +1,30 @@
+# MVP List
+
+### 1. Hosting on Heroku
+
+### 2. New account creation, login, and guest/demo login 
+  + Users can sign up, sign in, log out
+  + Users can use a demo login to try the site
+  + Users can't use certain features without logging in (creating videos & likes)
+
+### 3. Video uploading and playback 
+  + Users have channels
+  + Users can upload videos to their channel
+  + Users can see and play videos
+
+### 4. Likes (04/10/2018, 2 days)
+  + Logged in users can 'like' or 'dislike' videos
+  + The like ratio is displayed for each video
+
+### 5. Comments on videos
+  + Logged in users can comment on any video
+  + Users can see all comments on video
+
+### 6. Search 
+  + Users can search for other videos and channels 
+  + Video/Channels can be searched via title
+
+### 7. Production README (04/13/2018, 0.5 days)
+
+###Extra Additions
+  + Subscriptions
