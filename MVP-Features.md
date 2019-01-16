@@ -31,4 +31,7 @@
   + Users can subscribe to channels 
   + Users can see all subscriptions/subscribers of a channel
 
+### Playlists
+  + Users can add videos to playlists
+  + All users can see other user playlists 
 
