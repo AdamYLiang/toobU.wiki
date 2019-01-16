@@ -26,5 +26,9 @@
 
 ### 7. Production README (04/13/2018, 0.5 days)
 
-###Extra Additions
-  + Subscriptions
+# Extra Additions
+### Subscriptions
+  + Users can subscribe to channels 
+  + Users can see all subscriptions/subscribers of a channel
+
+
