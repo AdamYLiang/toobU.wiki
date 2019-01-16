@@ -28,6 +28,35 @@
 
 + `author_id` references `users`
 + index on `author_id`
+
+## `channels`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null                       |
+| `description`        | string    |                                |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `user_id` references `users`
++ index on `[:name, :user_id], unique: true`
++ index on `user_id`
+
+## `subscriptions`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `channel_id`         | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `user_id` references `users`
++ `channel_id` references `channels`
++ index on `[:user_id, :channel_id], unique: true`
++ index on `channel_id`
++ index on `user_id`
   
 ## `comments`
 | column name       | data type | details                        |
