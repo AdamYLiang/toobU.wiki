@@ -63,6 +63,20 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `body`            | string    | not null                       |
+| `user_id`         | integer   | not null, indexed, foreign key | 
+| `video_id`        | integer   | not null, indexed, foreign key |            
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `video_id` references `videos`
++ index on `:user_id, unique: true`
+
+## `likes`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `thumbs_up`       | boolean   | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `likeable_id`     | integer   | not null, indexed, foreign key |
 | `likeable_type`   | string    | not null, indexed,             |             
@@ -72,21 +86,6 @@
 + `user_id` references `users`  
 + `likeable_id` and `likeable_type` are polymorphic associations
 + index on `[likeable_id, likeable_type, and user_id], unique: true`
-+ index on `:user_id, unique: true`
-
-## `likes`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `thumbs_up`       | boolean   | not null                       |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `video_id`        | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `user_id` references `users`  
-+ `video_id` references `videos`
-+ index on `[:video_id, :user_id], unique: true`
 + index on `:user_id, unique: true`
 
 ## `playlists`
