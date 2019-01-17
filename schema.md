@@ -22,18 +22,18 @@
 | `title`              | string    | not null                       |
 | `description`        | string    |                                |
 | `url`                | string    |                                |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `channel_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` references `users`
++ `channel_id` references `channels`
 + index on `author_id`
 
 ## `channels`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `name`               | string    | not null                       |
+| `name`               | string    | not null, unique               |
 | `description`        | string    |                                |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -64,13 +64,14 @@
 | `id`              | integer   | not null, primary key          |
 | `body`            | string    | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `video_id`        | integer   | not null, indexed, foreign key |             
+| `likeable_id`     | integer   | not null, indexed, foreign key |
+| `likeable_type`   | string    | not null, indexed,             |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `video_id` references `videos`
-+ index on `[:video_id, :user_id], unique: true`
++ `likeable_id` and `likeable_type` are polymorphic associations
++ index on `[likeable_id, likeable_type, and user_id], unique: true`
 + index on `:user_id, unique: true`
 
 ## `likes`
@@ -98,10 +99,10 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `author_id` references `users`
-+ index on `[:title, :user_id], unique: true`
++ index on `[:title, :author_id], unique: true`
 + index on `:author_id`
 
-## `playlists_videos`
+## `playlist_videos`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
@@ -112,3 +113,5 @@
 
 + `playist_id` references `playlists`
 + `video_id` references `videos`
++ index on `playlist_id`
++ index on `video_id`
