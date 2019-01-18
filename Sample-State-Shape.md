@@ -9,14 +9,20 @@
         title: "An Amazing Video",
         description: "Truly Fantastic",
         url: "https://www.youtube.com/watch?FILLERTEXT",
-        channel_id: 1
+        channel_id: 1,
+        commentIds: [1],
+        numLikes: 3,
+        numDislikes: 0
       },
       2: {
         id: 2,
         title: "A Terrible Video",
         description: "Truly subpar",
         url: "https://www.youtube.com/watch?TEXTFILLER",
-        channel_id: 1
+        channel_id: 1,
+        commentIds: [2]
+        numLikes: 0,
+        numDislikes: 3
       },
       3: {
         id: 3,
@@ -30,16 +36,14 @@
       17: {
         id: 11,
         username: "video_enjoyer_17",
-        authoredCommentIds: 2
-        likedVideoIds: 1
+        likedCommentIds: 2,
+        likedVideoIds: [1, 3],
+        subscribedChannelIds: [2]
         
       },
       18: {
         id: 25,
         username: "HughMann",
-        authoredCommentIds: 1
-        likedCommentIds: 2
-        likedVideoIds: [1, 3]
       }
     },
     channels: {
@@ -47,13 +51,17 @@
         id: 1,
         name: "I Enjoy Videos",
         description: "I enjoy watching nice videos",
-        user_id: 17
+        user_id: 17,
+        video_ids: [1,2]
+        numSubscribers: 1 
       },
       2: {
         id: 2,
         name: "Ordinary",
         description: "Brilliant",
-        user_id: 18
+        user_id: 18,
+        video_ids: [3],
+        numSubscriber: 1
       },
     }
     comments: {
@@ -61,12 +69,16 @@
         id: 1,
         body: "This is an amazing video",
         user_id: 17,
+        numLikes: 0,
+        numDislikes: 0,
         video_id: 1
       },
       2: {
         id: 2,
         body: "This is a terrible video",
         user_id: 18,
+        numLikes: 1,
+        numDislikes: 0,
         video_id: 2
       },
     }
@@ -74,7 +86,8 @@
       1: {
         id: 1,
         title: "Random Playlist",
-        author_id: 17
+        author_id: 17,
+        video_ids: [1,3]
       },
     }
   },
