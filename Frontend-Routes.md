@@ -11,32 +11,24 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/`
   + `VideoIndex`
     + `VideoIndexItem`
-
 + `/login`
   + `SessionForm`
-
 + `/signup`
   + `SessionForm`
-
 + `/videos/:videoId`
   + `VideoComponent`
   + `CommentIndex`
     + `CommentIndexItem`
-
 + `/videos/new`
   + `VideoForm`
-
 + `/videos/:videoId/edit`
   + `VideoForm`
-
 + `/users/:userId`
   + `UserComponent`
   + `ChannelIndex`
     + `ChannelIndexItem`
-
 + `/users/:userId/edit`
   + `UserForm`
-
 + `/channels/:channelId`
   + `ChannelComponent`
   + `VideoIndex`
