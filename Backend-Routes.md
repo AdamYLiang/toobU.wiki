@@ -30,8 +30,8 @@
 + `DELETE /api/channels/:id` - remove a channel
 
 ### `subscriptions`
-+ `POST /api/users/:user_id/subscriptions/:channel_id` - subscribe user to channel
-+ `DELETE /api/users/:user_id/subscriptions/:channel_id` - remove user from subscription
++ `POST /api/subscriptions/:channel_id` - subscribe user to channel
++ `DELETE /api/subscriptions/:channel_id` - remove user from subscription
 
 ### `comments`
 + `GET /api/videos/:video_id/comments` - returns relevant comments for video
