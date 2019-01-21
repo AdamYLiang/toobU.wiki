@@ -9,7 +9,7 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 + `/`
-  + HomeViewComponent
+  + `HomeViewComponent`
   + Multiple `ChannelList`s
     + `VideoIndex`
       + `VideoIndexItem`
