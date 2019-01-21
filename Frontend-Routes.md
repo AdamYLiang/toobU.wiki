@@ -35,6 +35,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ChannelComponent`
   + `VideoIndex`
     + `VideoIndexItem`
-+ '/results/:searchQuery
-  + 'VideoIndex'
-   + 'VideoIndexItem'
++ `/results/:searchQuery`
+  + `VideoIndex`
+   + `VideoIndexItem`
