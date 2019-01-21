@@ -9,8 +9,9 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 + `/`
-  + `VideoIndex`
-    + `VideoIndexItem`
+  + Multiple 'ChannelList's
+    + `VideoIndex`
+      + `VideoIndexItem`
 + `/login`
   + `SessionForm`
 + `/signup`
@@ -29,7 +30,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
     + `ChannelIndexItem`
 + `/users/:userId/edit`
   + `UserForm`
-+ `/channels/:channelId`
++ `/channel/:channelId`
   + `ChannelComponent`
   + `VideoIndex`
     + `VideoIndexItem`
++ '/results/:searchQuery
+  + 'VideoIndex'
+   + 'VideoIndexItem'
