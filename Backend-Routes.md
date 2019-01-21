@@ -33,7 +33,7 @@
 + `POST /api/users/:user_id/subscriptions/:channel_id` - subscribe user to channel
 + `DELETE /api/users/:user_id/subscriptions/:channel_id` - remove user from subscription
 
-### `channels`
+### `comments`
 + `GET /api/videos/:video_id/comments` - returns relevant comments for video
 + `POST /api/videos/:video_id/comments` - creates a comment on video
 + `PATCH /api/comments/:id` - edit a comment
