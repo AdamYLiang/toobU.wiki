@@ -27,7 +27,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `channel_id` references `channels`
-+ index on `author_id`
++ index on `channel_id`
 
 ## `channels`
 | column name          | data type | details                        |
