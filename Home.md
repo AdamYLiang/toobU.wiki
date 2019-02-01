@@ -1,6 +1,6 @@
 Welcome to the toobU wiki!
 
-Live: In progress, check back soon! 
+Live: [Link](https://toobu.herokuapp.com/#/)
 
 + [MVP Features List](https://github.com/AdamYLiang/toobU/wiki/MVP-Features)
 + [Schema](https://github.com/AdamYLiang/toobU/wiki/schema)
